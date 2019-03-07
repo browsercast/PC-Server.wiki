@@ -1,0 +1,1 @@
+Will this library help https://pressurejs.com/ for track pad like area on https://github.com/browsercast/web-remote
